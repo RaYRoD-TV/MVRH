@@ -1192,16 +1192,18 @@
       "port": "MVRH Retro 3D",
       "nintendo": true,
       "group": "NES",
-      "version": "3",
+      "version": "4",
       "installDir": "mvrh/games/SuperMarioBros3",
       "patchDir": "launcher/SuperMarioBros3",
       "officialHome": "https://rayrodtv.com/",
       "officialName": "Super Mario Bros. 3 VR",
-      "officialZip": "SuperMarioBros3-base.zip",
+      "officialZip": "SuperMarioBros3-base-2.zip",
       "exeName": "SMB3Recomp.exe",
       "patchFile": "smb3vr.patch",
-      "whatsNew": "Plays SMB3 stage music on launch, renders opening Mario and Luigi as crisp pixel blocks, and centers the stage.",
+      "whatsNew": "Fixes test-build installation on existing hubs, eliminates floor fall-through and wall clipping, smooths running movement, and adds a clean stage-end exit.",
       "changelog": [
+        "Version 4 - Fixes test-build installation on existing Multiverse VR Hub installs so the models folder unpacks cleanly on every hub.",
+        "Version 4 - Eliminates floor fall-through and wall clipping (including one-way clouds, edges, and pipe rims), smooths running movement and turnarounds, and adds a clean apron walk-off transition at the end of every stage so Mario never walks through a wall.",
         "Version 3 - Opening stage music plays right at launch and fades cleanly into the Start chime.",
         "Version 3 - Opening Mario, Luigi, and Pixel Cast now render as crisp flat pixel blocks.",
         "Version 3 - Centers the opening theater stage view in both flat mode and VR.",
@@ -1211,9 +1213,9 @@
         "Version 1 - Includes Dreams-style Create Mode, unlimited rewind, level weather, and 3D VR hands."
       ],
       "launchNote": "First run asks once for your own Super Mario Bros. 3 (USA) (PRG 0) NES ROM (.nes) and remembers it. Starts in VR when a headset answers, or flat on your monitor. Right-stick click cycles VR views, hold Left Trigger to rewind, Right Grip + Right Trigger enters Create Mode, hold both grips to recenter.",
-      "payloadUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/smb3-patch/SuperMarioBros3-VR-3.zip",
-      "payloadSha256": "790d726a074cff2d0dcf3e468ca0bc34169c8c8b21c5091651c109a23c9478fa",
-      "payloadBytes": 123651758,
+      "payloadUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/smb3-patch/SuperMarioBros3-VR-4.zip",
+      "payloadSha256": "23f70a96f0cec7f30a902bd30c857db460605baa9695831a0753797feace4300",
+      "payloadBytes": 123660151,
       "status": "experimental"
     }
   ]
