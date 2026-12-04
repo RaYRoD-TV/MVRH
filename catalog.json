@@ -1142,6 +1142,37 @@
       "nintendo": true,
       "group": "GAMECUBE",
       "status": "coming soon"
+    },
+    {
+      "id": "smb3",
+      "name": "Super Mario Bros. 3 in 3D VR",
+      "title": "Super Mario Bros. 3",
+      "port": "MVRH Retro 3D",
+      "nintendo": true,
+      "group": "NES",
+      "version": "3",
+      "installDir": "mvrh/games/SuperMarioBros3",
+      "patchDir": "launcher/SuperMarioBros3",
+      "officialHome": "https://rayrodtv.com/",
+      "officialName": "Super Mario Bros. 3 VR",
+      "officialZip": "SuperMarioBros3-base.zip",
+      "exeName": "SMB3Recomp.exe",
+      "patchFile": "smb3vr.patch",
+      "whatsNew": "Plays SMB3 stage music on launch, renders opening Mario and Luigi as crisp pixel blocks, and centers the stage.",
+      "changelog": [
+        "Version 3 - Opening stage music plays right at launch and fades cleanly into the Start chime.",
+        "Version 3 - Opening Mario, Luigi, and Pixel Cast now render as crisp flat pixel blocks.",
+        "Version 3 - Centers the opening theater stage view in both flat mode and VR.",
+        "Version 2 - Includes all 67 custom 3D character, enemy, boss, and power-up models.",
+        "Version 2 - Sets Retro CRT to Light and Cast to Pixel by default.",
+        "Version 1 - Full 3D rebuild of all 8 worlds in native OpenXR VR, driven by your own NES ROM.",
+        "Version 1 - Includes Dreams-style Create Mode, unlimited rewind, level weather, and 3D VR hands."
+      ],
+      "launchNote": "First run asks once for your own Super Mario Bros. 3 (USA) (PRG 0) NES ROM (.nes) and remembers it. Starts in VR when a headset answers, or flat on your monitor. Right-stick click cycles VR views, hold Left Trigger to rewind, Right Grip + Right Trigger enters Create Mode, hold both grips to recenter.",
+      "payloadUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/smb3-patch/SuperMarioBros3-VR-3.zip",
+      "payloadSha256": "790d726a074cff2d0dcf3e468ca0bc34169c8c8b21c5091651c109a23c9478fa",
+      "payloadBytes": 123651758,
+      "status": "experimental"
     }
   ]
 }
