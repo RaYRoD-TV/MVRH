@@ -84,7 +84,14 @@
       "name": "Sonic Robo Blast 2 VR",
       "title": "Sonic Robo Blast 2",
       "status": "available",
-      "version": "2",
+      "version": "3",
+      "whatsNew": "First Person Move by Head now steers where you look, and VR triggers, grips and stick click can be bound.",
+      "changelog": [
+        "Patch 3 - First Person Move by Head turns your body and modded thrust where you look.",
+        "Patch 3 - Netgame resyncs keep your First Person head angle instead of snapping.",
+        "Patch 3 - VR triggers, grips and right stick click can be bound in Setup Controls.",
+        "Patch 3 - Bound VR controls show friendly names in menus, and Y clears a row."
+      ],
       "installDir": "mvrh/games/SonicRoboBlast2",
       "patchDir": "launcher/SonicRoboBlast2",
       "officialHome": "https://github.com/STJr/SRB2",
@@ -107,9 +114,9 @@
         "models/"
       ],
       "launchNote": "Won't start? You're probably missing the Microsoft Visual C++ Redistributable for x64. Free from Microsoft, quick install, then give it another go.",
-      "payloadUrl": "https://rayrod-tv.github.io/MVRH/SonicRoboBlast2-VR-2.zip",
-      "payloadSha256": "d60aaf35d6a8d2b56b82ed30c63c2cf2b609555b51ab1dc496817b01df1fabfe",
-      "payloadBytes": 5143142,
+      "payloadUrl": "https://rayrod-tv.github.io/MVRH/SonicRoboBlast2-VR-3.zip",
+      "payloadSha256": "67b2069b964a39766f6ee82409330893a98811084f52721a8c85b262ae6e42df",
+      "payloadBytes": 5152802,
       "group": "PC"
     },
     {
@@ -210,9 +217,12 @@
       "nintendo": true,
       "group": "N64",
       "status": "available",
-      "version": "6",
-      "whatsNew": "The pause screen hint now has the VR options and the F1 settings note on separate lines.",
+      "version": "7",
+      "whatsNew": "Fixes the Warp Zone yellow screen and cleans up OpenGL, controller and timer leaks in long play.",
       "changelog": [
+        "Patch 7 - Fixes Warp Zone and sky-dome-off stages turning yellow or flattening in VR.",
+        "Patch 7 - Stops OpenGL errors and controller ref leaks from building up in VR.",
+        "Patch 7 - Stops long sessions from slowing down over repeated retries and stage runs.",
         "Patch 6 - The pause screen hint is two lines: R trigger for VR options, then F1 for the game's own settings.",
         "Patch 5 - The sky meets the ground the way the game draws it: no grey band between the clouds and the ground on Katina, Zoness and the other planet levels.",
         "Patch 4 - To Map and To Title no longer mark the mission you left as cleared.",
@@ -243,9 +253,9 @@
         "$ROM",
         "starship.o2r"
       ],
-      "payloadUrl": "https://rayrod-tv.github.io/MVRH/StarFox64-VR-6.zip",
-      "payloadSha256": "046c256a50ec956ad4ae1e396b5cafaa463cb16cbe81854626ba2fc972b2b893",
-      "payloadBytes": 3843181
+      "payloadUrl": "https://rayrod-tv.github.io/MVRH/StarFox64-VR-7.zip",
+      "payloadSha256": "447b03dee1bcc2589ca79321ef9722e237289485af34a4c3ce8a41f7024872ca",
+      "payloadBytes": 3726066
     },
     {
       "id": "mk64",
@@ -255,7 +265,7 @@
       "nintendo": true,
       "group": "N64",
       "status": "available",
-      "version": "8",
+      "version": "10",
       "installDir": "mvrh/games/MarioKart64",
       "patchDir": "launcher/MarioKart64",
       "officialHome": "https://github.com/HarbourMasters/SpaghettiKart",
@@ -271,8 +281,11 @@
       "questData": [
         "$ROM"
       ],
-      "whatsNew": "Mario Kart 64 now holds full speed on Quest 3, even when you look straight down the track.",
+      "whatsNew": "VR startup now checks running VR runtimes more reliably and asks laptops to use the dedicated GPU.",
       "changelog": [
+        "Patch 10 - Picks the headset cleanly when more than one VR app is installed.",
+        "Patch 10 - Asks hybrid-GPU laptops to use the dedicated graphics card in VR.",
+        "Patch 10 - Logs the active GPU and flags GPU mismatches clearly in vr-log.txt.",
         "Patch 9 - Fixes the last Quest slowdown when you look straight down the track.",
         "Patch 8 - Quest now draws the track around you, so a fresh install runs at full speed.",
         "Patch 8 - The PC build now stops scenery vanishing when you look around in VR.",
@@ -307,9 +320,9 @@
           "file": "mk64-reloaded-4k.o2r"
         }
       ],
-      "payloadUrl": "https://rayrod-tv.github.io/MVRH/MarioKart64-VR-8.zip",
-      "payloadSha256": "1b35c1c171c4b388f891fc8bbfa346ab41cfa9297fdf66bd6344c6b99a0c8e12",
-      "payloadBytes": 4362534,
+      "payloadUrl": "https://rayrod-tv.github.io/MVRH/MarioKart64-VR-10.zip",
+      "payloadSha256": "c948e68d322d17d581a76ff6af4ee4e196f1f8f299a73e9ea73aad49ffb4e1a4",
+      "payloadBytes": 4374685,
       "questApkUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/mk64-quest/MarioKart64-VR-Quest.apk",
       "questApkSha256": "bbe692b2097233f84c512b619cdb8216c9b7ef4b0de683ee874e4d670bd7fc47",
       "questApkBytes": 21000903
