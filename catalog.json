@@ -1100,7 +1100,7 @@
       "port": "WiiCompiled",
       "nintendo": true,
       "group": "GAMECUBE",
-      "version": "10",
+      "version": "11",
       "installDir": "mvrh/games/LuigisMansion",
       "patchDir": "launcher/LuigisMansion",
       "officialHome": "https://github.com/patchzyy/Wiicompiled",
@@ -1108,8 +1108,13 @@
       "officialZip": "Wiicompiled-a135beb201042b20f390c6695ca6b26768820fb4.zip",
       "exeName": "Wiicompiled-a135beb201042b20f390c6695ca6b26768820fb4/Luigi's Mansion VR.exe",
       "patchFile": "lmvr.patch",
-      "whatsNew": "Removes the flat polygons inside the flashlight beam in First Person and closes the hollow wrist on Luigi's VR gloves.",
+      "whatsNew": "Swaps GBH map sticks, starts flashlight off, defaults to high quality, adds Y Save/Skip prompts, and fixes GBH top text.",
       "changelog": [
+        "Version 11 - Game Boy Horror map now uses left stick to navigate and right stick for floors.",
+        "Version 11 - Flashlight now starts off by default until you press B.",
+        "Version 11 - Defaults to crisp high-quality rendering (4x VR auto-cap, 3x flatscreen).",
+        "Version 11 - Press Y on Pause to Save Game directly, or Y on Title/File Select to Skip Intro.",
+        "Version 11 - Fixed Game Boy Horror photo mode camera text clipping at the top in VR.",
         "Version 10 - Removed the flat crossed polygons inside the flashlight beam in First Person.",
         "Version 10 - Fixed the hollow see-through wrist hole on Luigi's VR gloves.",
         "Version 9 - Added Luigi's left hand tracking in First Person VR alongside the right hand.",
@@ -1154,9 +1159,9 @@
         "Version 1 - Sets itself up from your own USA disc (GLME01), with no game files."
       ],
       "launchNote": "First run only: a setup window opens, asks for your own USA disc image (game ID GLME01) first and then builds the game on your PC by itself. It downloads about 700 MB of tools, needs about 8 GB of free space while it works and takes several minutes. After that it starts straight away in VR when a headset answers, or on your monitor without one (or with --flat).",
-      "payloadUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/lm-patch/LuigisMansion-VR-10.zip",
-      "payloadSha256": "d4c0a954346304bbbf78c1215cd7ed52654a4f5789b7714ead0b87bd43b1714f",
-      "payloadBytes": 1005806,
+      "payloadUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/lm-patch/LuigisMansion-VR-11.zip",
+      "payloadSha256": "60b6969114df97b8aa3885ccd56c3ba1ebd9161d12d2ddaf3267bd1e23d1c341",
+      "payloadBytes": 1006328,
       "status": "experimental"
     },
     {
