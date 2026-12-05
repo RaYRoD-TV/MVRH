@@ -1113,7 +1113,7 @@
       "port": "WiiCompiled",
       "nintendo": true,
       "group": "GAMECUBE",
-      "version": "12",
+      "version": "13",
       "installDir": "mvrh/games/LuigisMansion",
       "patchDir": "launcher/LuigisMansion",
       "officialHome": "https://github.com/patchzyy/Wiicompiled",
@@ -1121,8 +1121,10 @@
       "officialZip": "Wiicompiled-a135beb201042b20f390c6695ca6b26768820fb4.zip",
       "exeName": "Wiicompiled-a135beb201042b20f390c6695ca6b26768820fb4/Luigi's Mansion VR.exe",
       "patchFile": "lmvr.patch",
-      "whatsNew": "Keeps both VR hands always visible and locked 1:1 to controllers, seals glove wrists, and fixes door black screens.",
+      "whatsNew": "Restores First Person ghost combat by default with full 3D VR hand flashlight aim and instant First/Third switching.",
       "changelog": [
+        "Version 13 - Restored First Person ghost combat by default and fixed Ghost Combat switching.",
+        "Version 13 - Fixed VR right-hand 3D flashlight aim (up/down/left/right) before vacuuming.",
         "Version 12 - Both VR hands now stay visible even when flashlight and vacuum are off.",
         "Version 12 - Locked VR hands rigidly to controllers so Luigi's animations never drift them.",
         "Version 12 - Sealed the open wrist rim on both gloves so you never see inside them.",
@@ -1176,9 +1178,9 @@
         "Version 1 - Sets itself up from your own USA disc (GLME01), with no game files."
       ],
       "launchNote": "First run only: a setup window opens, asks for your own USA disc image (game ID GLME01) first and then builds the game on your PC by itself. It downloads about 700 MB of tools, needs about 8 GB of free space while it works and takes several minutes. After that it starts straight away in VR when a headset answers, or on your monitor without one (or with --flat).",
-      "payloadUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/lm-patch/LuigisMansion-VR-12.zip",
-      "payloadSha256": "063e206781447f892c5c28a480b9c951bb3d864562bb6f922f0cb4423f621db2",
-      "payloadBytes": 1007812,
+      "payloadUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/lm-patch/LuigisMansion-VR-13.zip",
+      "payloadSha256": "1d49c28e365d98913dd34a4c62e90396d7691272f2cad818923b6c068bd9c577",
+      "payloadBytes": 1007887,
       "status": "experimental"
     },
     {
