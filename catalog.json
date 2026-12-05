@@ -211,7 +211,7 @@
   "held": [
     {
       "id": "sf64",
-      "name": "Star Fox 64 (Starship) \u2013 VR patch",
+      "name": "Star Fox 64 (Starship) – VR patch",
       "title": "Star Fox 64",
       "port": "Starship",
       "nintendo": true,
@@ -259,7 +259,7 @@
     },
     {
       "id": "mk64",
-      "name": "Mario Kart 64 (SpaghettiKart) \u2013 VR patch",
+      "name": "Mario Kart 64 (SpaghettiKart) – VR patch",
       "title": "Mario Kart 64",
       "port": "SpaghettiKart",
       "nintendo": true,
@@ -329,7 +329,7 @@
     },
     {
       "id": "sm64",
-      "name": "Super Mario 64 (sm64coopdx) \u2013 VR patch",
+      "name": "Super Mario 64 (sm64coopdx) – VR patch",
       "title": "Super Mario 64",
       "port": "sm64coopdx",
       "nintendo": true,
@@ -438,7 +438,7 @@
     },
     {
       "id": "fzx",
-      "name": "F-Zero X (G-Diffuser) \u2013 VR patch",
+      "name": "F-Zero X (G-Diffuser) – VR patch",
       "title": "F-Zero X",
       "port": "G-Diffuser",
       "nintendo": true,
@@ -487,7 +487,7 @@
     },
     {
       "id": "dkr64",
-      "name": "Diddy Kong Racing (Golden Balloon) \u2013 VR patch",
+      "name": "Diddy Kong Racing (Golden Balloon) – VR patch",
       "title": "Diddy Kong Racing",
       "port": "Golden Balloon",
       "nintendo": true,
@@ -566,7 +566,7 @@
       "port": "BattleShip",
       "nintendo": true,
       "group": "N64",
-      "version": "5",
+      "version": "6",
       "installDir": "mvrh/games/Smash64",
       "patchDir": "launcher/Smash64",
       "officialHome": "https://github.com/JRickey/BattleShip",
@@ -574,8 +574,11 @@
       "officialZip": "BattleShip-windows.zip",
       "exeName": "BattleShip.exe",
       "patchFile": "smash64vr.patch",
-      "whatsNew": "Smash 64 VR version 5 (public release): Street Fighter IV 3DS style Shoulder Cam, seamless 360 VR sky dome, zero-clipping Fighter Eyes, 2-axis Immersive Cam, hand swings, directional haptics, Diorama turntable and MR passthrough.",
+      "whatsNew": "Fixed PSVR2 Sense Start/Pause: Options button pulse latch, Y (Triangle) Start on menus, and Hold Y pause.",
       "changelog": [
+        "Version 6 - Fixed PSVR2 Sense Start: latched short Options taps and added right-hand menu.",
+        "Version 6 - Solo Y (Triangle) now presses Start on menus, character select, and pause.",
+        "Version 6 - Hold Y to pause mid-fight without stray taps; new START BUTTON row on VR FEEL.",
         "Version 5 - New Shoulder Cam default (Street Fighter IV 3DS style): frames your fighter and rival with zero clipping and natural left/right controls.",
         "Version 5 - STYLE row on Shoulder Cam switches live between SHOULDER, OVER BACK and zero-clipping FIGHTER EYES (hides your own head while keeping fists visible).",
         "Version 5 - Upgraded 360-degree VR sky dome: curved stage painting at true 1:1 aspect with soft elliptical feathering and smooth all-around horizon gradient.",
@@ -611,9 +614,9 @@
       "romFile": "baserom.us.z64",
       "romSha256": "15592e79d3c5295cef4371d4992f0bd25bec2102fc29644c93e682f7ea99ef3d",
       "launchNote": "First start only: the game builds its data from your own copy (USA, version 1.0) before the title screen, which takes a moment. Start your headset first (Virtual Desktop, Link or SteamVR), or the game opens flat on your monitor. Pause, then the right trigger opens the VR page.",
-      "payloadUrl": "https://rayrod-tv.github.io/MVRH/Smash64-VR-5.zip",
-      "payloadSha256": "b95e66b02d6b1bfbd89eb9f3a460a1cc4e37f14393a776bc905f384a5cd87df7",
-      "payloadBytes": 6333663,
+      "payloadUrl": "https://rayrod-tv.github.io/MVRH/Smash64-VR-6.zip",
+      "payloadSha256": "0fc0d46ac30d9e9bafd86f2fa24b548ad8f2042c4d21cdf698027d32364f0194",
+      "payloadBytes": 6653557,
       "status": "available"
     },
     {
