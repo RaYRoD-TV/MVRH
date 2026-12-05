@@ -236,10 +236,10 @@
     "bytes": 8044989
   },
   "hub": {
-    "version": "1.0.38",
-    "url": "https://github.com/RaYRoD-TV/MVRH/releases/download/hub-1.0.38/MultiverseVRHub.exe",
-    "sha256": "621ae72126e61e561eba911898ea593fc4e1de28586af626ea81e43820dc22c6",
-    "bytes": 21261312,
+    "version": "1.0.39",
+    "url": "https://github.com/RaYRoD-TV/MVRH/releases/download/hub-1.0.39/MultiverseVRHub.exe",
+    "sha256": "2983e3522541ecacfa6f916ccb1c157bbb782da93dc7645ffefd4569b1d0127b",
+    "bytes": 21274112,
     "page": "https://github.com/RaYRoD-TV/MVRH/releases/latest"
   },
   "held": [
