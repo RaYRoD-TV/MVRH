@@ -211,7 +211,7 @@
   "held": [
     {
       "id": "sf64",
-      "name": "Star Fox 64 (Starship) – VR patch",
+      "name": "Star Fox 64 (Starship) \u2013 VR patch",
       "title": "Star Fox 64",
       "port": "Starship",
       "nintendo": true,
@@ -259,7 +259,7 @@
     },
     {
       "id": "mk64",
-      "name": "Mario Kart 64 (SpaghettiKart) – VR patch",
+      "name": "Mario Kart 64 (SpaghettiKart) \u2013 VR patch",
       "title": "Mario Kart 64",
       "port": "SpaghettiKart",
       "nintendo": true,
@@ -329,7 +329,7 @@
     },
     {
       "id": "sm64",
-      "name": "Super Mario 64 (sm64coopdx) – VR patch",
+      "name": "Super Mario 64 (sm64coopdx) \u2013 VR patch",
       "title": "Super Mario 64",
       "port": "sm64coopdx",
       "nintendo": true,
@@ -438,7 +438,7 @@
     },
     {
       "id": "fzx",
-      "name": "F-Zero X (G-Diffuser) – VR patch",
+      "name": "F-Zero X (G-Diffuser) \u2013 VR patch",
       "title": "F-Zero X",
       "port": "G-Diffuser",
       "nintendo": true,
@@ -487,7 +487,7 @@
     },
     {
       "id": "dkr64",
-      "name": "Diddy Kong Racing (Golden Balloon) – VR patch",
+      "name": "Diddy Kong Racing (Golden Balloon) \u2013 VR patch",
       "title": "Diddy Kong Racing",
       "port": "Golden Balloon",
       "nintendo": true,
@@ -1198,7 +1198,7 @@
       "port": "MVRH Retro 3D",
       "nintendo": true,
       "group": "NES",
-      "version": "5",
+      "version": "6",
       "installDir": "mvrh/games/SuperMarioBros3",
       "patchDir": "launcher/SuperMarioBros3",
       "officialHome": "https://rayrodtv.com/",
@@ -1233,7 +1233,9 @@
       "payloadUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/smb3-patch/SuperMarioBros3-VR-5.zip",
       "payloadSha256": "4f96f3fcec45223f491974384b607fda02ce59cec4fc48fb9189b657079bb8a1",
       "payloadBytes": 123681404,
-      "status": "experimental"
+      "status": "experimental",
+      "patch": "https://github.com/RaYRoD-TV/MVRH/releases/download/smb3-patch/SuperMarioBros3-VR-6.zip",
+      "patchSha256": "dba02131aed944b0e7a6a53089082034625026a47db0fda2c38249c7f2211ae2"
     }
   ]
 }
