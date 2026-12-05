@@ -39,7 +39,41 @@
       ],
       "payloadUrl": "https://rayrod-tv.github.io/MVRH/BanjoKazooie-VR-3.zip",
       "payloadSha256": "1a4a46fe22333ad314a9eb70868446d1f62b32db63953546a415fc423088c9a2",
-      "payloadBytes": 3979916
+      "payloadBytes": 3979916,
+      "addons": [
+        {
+          "id": "bk-reloaded-hd",
+          "name": "BK-Reloaded HD Textures",
+          "note": "GhostlyDark's HD retexture, built for Lighthouse",
+          "creator": "GhostlyDark",
+          "page": "https://github.com/GhostlyDark/BK-Reloaded",
+          "url": "https://github.com/GhostlyDark/BK-Reloaded/releases/download/v0.2.1/bk-reloaded-v0.2.1-lh-o2r-hd.7z",
+          "bytes": 16755303,
+          "sha256": "ec1d533bce08b2b59fe71f60ebe6a6aa0782278ee952077c1a2f6f55a42f40af",
+          "into": "mods",
+          "file": "bk-reloaded-hd.o2r",
+          "extract": true,
+          "extractFile": "*.o2r",
+          "group": "bk-reloaded",
+          "kind": "texture"
+        },
+        {
+          "id": "bk-reloaded-4k",
+          "name": "BK-Reloaded 4K Textures",
+          "note": "The same pack at 4K for Lighthouse. Wants a high-VRAM GPU.",
+          "creator": "GhostlyDark",
+          "page": "https://github.com/GhostlyDark/BK-Reloaded",
+          "url": "https://github.com/GhostlyDark/BK-Reloaded/releases/download/v0.2.1/bk-reloaded-v0.2.1-lh-o2r-4k.7z",
+          "bytes": 29702679,
+          "sha256": "9f21f6bac36fd24138903e1f9d760e120c572b3d72124df59ed89f2430c9c477",
+          "into": "mods",
+          "file": "bk-reloaded-4k.o2r",
+          "extract": true,
+          "extractFile": "*.o2r",
+          "group": "bk-reloaded",
+          "kind": "texture"
+        }
+      ]
     },
     {
       "id": "dkr",
@@ -202,10 +236,10 @@
     "bytes": 8044989
   },
   "hub": {
-    "version": "1.0.36",
-    "url": "https://github.com/RaYRoD-TV/MVRH/releases/download/hub-1.0.36/MultiverseVRHub.exe",
-    "sha256": "32c6ccad47319d86a15f3ce29eb264c96fa03d911bba12c61d2d0a630835fb92",
-    "bytes": 5760000,
+    "version": "1.0.37",
+    "url": "https://github.com/RaYRoD-TV/MVRH/releases/download/hub-1.0.37/MultiverseVRHub.exe",
+    "sha256": "67ba55dd12a958f85a8b249d8d9c47bae00c7a963b75ae2859911c60d83f4151",
+    "bytes": 7427072,
     "page": "https://github.com/RaYRoD-TV/MVRH/releases/latest"
   },
   "held": [
@@ -303,21 +337,31 @@
       "addons": [
         {
           "id": "reloaded-hd",
-          "name": "MK64 Reloaded HD textures",
+          "name": "MK64 Reloaded HD Textures",
           "note": "GhostlyDark's HD retexture, built for SpaghettiKart",
           "creator": "GhostlyDark",
           "page": "https://github.com/GhostlyDark/MK64-Reloaded",
+          "url": "https://github.com/GhostlyDark/MK64-Reloaded/releases/download/v2026.04.03/mk64-reloaded-v2026.04.03-sk-hd.o2r",
+          "bytes": 444317469,
+          "sha256": "98d852481dbbd1ca378b79ca2146486848118879da9aa4612769eaaee6dba685",
           "into": "mods",
-          "file": "mk64-reloaded-hd.o2r"
+          "file": "mk64-reloaded-hd.o2r",
+          "group": "reloaded",
+          "kind": "texture"
         },
         {
           "id": "reloaded-4k",
-          "name": "MK64 Reloaded 4K textures",
-          "note": "The same pack at 4K. Much bigger, & it wants a card that can take it.",
+          "name": "MK64 Reloaded 4K Textures",
+          "note": "The same pack at 4K. Much bigger, and wants a high-VRAM GPU.",
           "creator": "GhostlyDark",
           "page": "https://github.com/GhostlyDark/MK64-Reloaded",
+          "url": "https://github.com/GhostlyDark/MK64-Reloaded/releases/download/v2026.04.03/mk64-reloaded-v2026.04.03-sk-4k.o2r",
+          "bytes": 1232814406,
+          "sha256": "391c5e72a5b271da4ce2bb1253025f355f72086e090e3821219fcd5a5c38c9c8",
           "into": "mods",
-          "file": "mk64-reloaded-4k.o2r"
+          "file": "mk64-reloaded-4k.o2r",
+          "group": "reloaded",
+          "kind": "texture"
         }
       ],
       "payloadUrl": "https://rayrod-tv.github.io/MVRH/MarioKart64-VR-10.zip",
@@ -434,7 +478,56 @@
       "payloadBytes": 3694028,
       "questApkUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/sm64-quest/SuperMario64-VR-Quest.apk",
       "questApkSha256": "55a151059a8369aa42e670d22cdaac05e9a3ab72e0511d7c3d80bce17fcaa633",
-      "questApkBytes": 99204624
+      "questApkBytes": 99204624,
+      "addons": [
+        {
+          "id": "sm64-reloaded-hd",
+          "name": "SM64 Reloaded HD Textures",
+          "note": "GhostlyDark's faithful HD retexture for DynOS Packs",
+          "creator": "GhostlyDark",
+          "page": "https://github.com/GhostlyDark/SM64-Reloaded",
+          "url": "https://github.com/GhostlyDark/SM64-Reloaded/releases/download/v2.6.0/sm64-reloaded-v2.6.0-sm64ex-hd.zip",
+          "bytes": 211176212,
+          "sha256": "c684e3565ee4b1e252faccdb70d33d1ed26eecce814a9d6916ee682790ad49d8",
+          "into": "dynos/packs",
+          "file": "SM64 Reloaded HD",
+          "extract": true,
+          "stripPrefix": "gfx",
+          "group": "sm64-reloaded",
+          "kind": "texture"
+        },
+        {
+          "id": "sm64-reloaded-4k",
+          "name": "SM64 Reloaded 4K Textures",
+          "note": "The same pack at full 4K for DynOS Packs. Wants a high-VRAM GPU.",
+          "creator": "GhostlyDark",
+          "page": "https://github.com/GhostlyDark/SM64-Reloaded",
+          "url": "https://github.com/GhostlyDark/SM64-Reloaded/releases/download/v2.6.0/sm64-reloaded-v2.6.0-sm64ex-4k.zip",
+          "bytes": 949859570,
+          "sha256": "6745beeef9af5109241f49ed2b3e5eafb93342615e0b82a129b7d400fcf47902",
+          "into": "dynos/packs",
+          "file": "SM64 Reloaded 4K",
+          "extract": true,
+          "stripPrefix": "gfx",
+          "group": "sm64-reloaded",
+          "kind": "texture"
+        },
+        {
+          "id": "mario-craft-64-hd",
+          "name": "Mario Craft 64 HD Textures",
+          "note": "Hypatia's stylized HD retexture packed for DynOS Packs",
+          "creator": "Hypatia & GhostlyDark",
+          "page": "https://github.com/GhostlyDark/Mario-Craft-64",
+          "url": "https://github.com/GhostlyDark/Mario-Craft-64/releases/download/v1.3/mario-craft-64-v1.3-sm64ex-hd.zip",
+          "bytes": 296870357,
+          "sha256": "d2ccb71a8dd18b4331b6db1b6ed5b25ea9ef662787cbb45b8a0440516c1884c5",
+          "into": "dynos/packs",
+          "file": "Mario Craft 64 HD",
+          "extract": true,
+          "stripPrefix": "gfx",
+          "kind": "texture"
+        }
+      ]
     },
     {
       "id": "fzx",
