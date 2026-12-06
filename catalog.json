@@ -1219,7 +1219,7 @@
       "port": "WiiCompiled",
       "nintendo": true,
       "group": "GAMECUBE",
-      "version": "13",
+      "version": "14",
       "installDir": "mvrh/games/LuigisMansion",
       "patchDir": "launcher/LuigisMansion",
       "officialHome": "https://github.com/patchzyy/Wiicompiled",
@@ -1227,8 +1227,11 @@
       "officialZip": "Wiicompiled-a135beb201042b20f390c6695ca6b26768820fb4.zip",
       "exeName": "Wiicompiled-a135beb201042b20f390c6695ca6b26768820fb4/Luigi's Mansion VR.exe",
       "patchFile": "lmvr.patch",
-      "whatsNew": "Restores First Person ghost combat by default with full 3D VR hand flashlight aim and instant First/Third switching.",
+      "whatsNew": "Fixes flipped right hand, keeps First Person during live ghost fights, and maps L3 tap to Pause for PSVR2/SteamVR.",
       "changelog": [
+        "Version 14 - Fixed right hand facing backward and matching arm length with the left hand.",
+        "Version 14 - Kept First Person combat active during live ghost fights (ignores battle cams).",
+        "Version 14 - Mapped L3 short tap to Pause/Menu for PSVR2 and SteamVR (Left Grip = Z).",
         "Version 13 - Restored First Person ghost combat by default and fixed Ghost Combat switching.",
         "Version 13 - Fixed VR right-hand 3D flashlight aim (up/down/left/right) before vacuuming.",
         "Version 12 - Both VR hands now stay visible even when flashlight and vacuum are off.",
@@ -1284,9 +1287,9 @@
         "Version 1 - Sets itself up from your own USA disc (GLME01), with no game files."
       ],
       "launchNote": "First run only: a setup window opens, asks for your own USA disc image (game ID GLME01) first and then builds the game on your PC by itself. It downloads about 700 MB of tools, needs about 8 GB of free space while it works and takes several minutes. After that it starts straight away in VR when a headset answers, or on your monitor without one (or with --flat).",
-      "payloadUrl": "https://rayrod-tv.github.io/MVRH/LuigisMansion-VR-13.zip",
-      "payloadSha256": "1d49c28e365d98913dd34a4c62e90396d7691272f2cad818923b6c068bd9c577",
-      "payloadBytes": 1007887,
+      "payloadUrl": "https://rayrod-tv.github.io/MVRH/LuigisMansion-VR-14.zip",
+      "payloadSha256": "716e83c1003330fdc8a655208779ff8a6eaca92469c0f3c15fb14e8e02909948",
+      "payloadBytes": 1008210,
       "status": "experimental"
     },
     {
