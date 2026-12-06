@@ -299,7 +299,7 @@
       "nintendo": true,
       "group": "N64",
       "status": "available",
-      "version": "10",
+      "version": "11",
       "installDir": "mvrh/games/MarioKart64",
       "patchDir": "launcher/MarioKart64",
       "officialHome": "https://github.com/HarbourMasters/SpaghettiKart",
@@ -315,8 +315,11 @@
       "questData": [
         "$ROM"
       ],
-      "whatsNew": "VR startup now checks running VR runtimes more reliably and asks laptops to use the dedicated GPU.",
+      "whatsNew": "Mario Kart 64 now closes cleanly in VR and flat mode, and no longer leaves a SpaghettiKart console window open.",
       "changelog": [
+        "Patch 11 - Fixes Mario Kart 64 failing to close cleanly in VR and leaving the SpaghettiKart console window open.",
+        "Patch 11 - Stops opening an extra SpaghettiKart console window on normal launch (pass --console if you want one).",
+        "Patch 11 - Closes the game cleanly when you exit from your VR headset dashboard.",
         "Patch 10 - Picks the headset cleanly when more than one VR app is installed.",
         "Patch 10 - Asks hybrid-GPU laptops to use the dedicated graphics card in VR.",
         "Patch 10 - Logs the active GPU and flags GPU mismatches clearly in vr-log.txt.",
@@ -364,9 +367,9 @@
           "kind": "texture"
         }
       ],
-      "payloadUrl": "https://rayrod-tv.github.io/MVRH/MarioKart64-VR-10.zip",
-      "payloadSha256": "c948e68d322d17d581a76ff6af4ee4e196f1f8f299a73e9ea73aad49ffb4e1a4",
-      "payloadBytes": 4374685,
+      "payloadUrl": "https://rayrod-tv.github.io/MVRH/MarioKart64-VR-11.zip",
+      "payloadSha256": "942b6aa11dc9fe5e72c76aa1d6804ff065b662e0614f00831579724680fc8d47",
+      "payloadBytes": 4500449,
       "questApkUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/mk64-quest/MarioKart64-VR-Quest.apk",
       "questApkSha256": "bbe692b2097233f84c512b619cdb8216c9b7ef4b0de683ee874e4d670bd7fc47",
       "questApkBytes": 21000903
