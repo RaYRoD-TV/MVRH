@@ -1117,7 +1117,7 @@
         "mario_kart_super_circuit_usa.gba"
       ],
       "launchNote": "Start your headset software first (Virtual Desktop, Link or SteamVR), or the game opens flat on your monitor. The hub asks for your own Mario Kart: Super Circuit (USA) ROM when you install. In a race, hold the right stick in for the VR menu, or pause and pull the right trigger.",
-      "payloadUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/mksc-patch/SuperCircuit-VR-43.zip",
+      "payloadUrl": "https://rayrod-tv.github.io/MVRH/SuperCircuit-VR-43.zip",
       "payloadSha256": "73d730c344dd56f7309dfa0b3c537cf72a5014d59573b6d1861a68db8de91bb6",
       "payloadBytes": 16678154,
       "status": "experimental"
@@ -1167,7 +1167,7 @@
         "Version 1 - Known problem: the machine has no glow on the boost pad or while boosting yet."
       ],
       "launchNote": "First run only: a setup window opens, asks for your own USA disc image (game ID GFZE01) first and then builds the game on your PC by itself. It downloads about 700 MB of tools, needs about 8 GB of free space while it works and takes several minutes. After that it starts straight away, and an update only builds what changed.",
-      "payloadUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/fzgx-patch/FZeroGX-VR-9.zip",
+      "payloadUrl": "https://rayrod-tv.github.io/MVRH/FZeroGX-VR-9.zip",
       "payloadSha256": "f7064b028e44d5c4b94f998db0ae56b557fd06f98068f6b3707a17cf798ea97e",
       "payloadBytes": 743054,
       "status": "experimental"
@@ -1207,7 +1207,7 @@
         "Version 1 - Sets itself up from your own USA disc (GMSE01), with no game files included."
       ],
       "launchNote": "First run only: a setup window opens, asks for your own USA disc image (game ID GMSE01) first and then builds the game on your PC by itself. It downloads about 700 MB of tools, needs about 8 GB of free space while it works and takes several minutes. After that it starts straight away, and an update only builds what changed.",
-      "payloadUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/sunshine-patch/SuperMarioSunshine-VR-1.zip",
+      "payloadUrl": "https://rayrod-tv.github.io/MVRH/SuperMarioSunshine-VR-1.zip",
       "payloadSha256": "00d4c9cc2f9d6076bc97d02d785b055c03b67d2f07f6ca0c63682604af01b6fa",
       "payloadBytes": 1003202,
       "status": "experimental"
@@ -1284,7 +1284,7 @@
         "Version 1 - Sets itself up from your own USA disc (GLME01), with no game files."
       ],
       "launchNote": "First run only: a setup window opens, asks for your own USA disc image (game ID GLME01) first and then builds the game on your PC by itself. It downloads about 700 MB of tools, needs about 8 GB of free space while it works and takes several minutes. After that it starts straight away in VR when a headset answers, or on your monitor without one (or with --flat).",
-      "payloadUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/lm-patch/LuigisMansion-VR-13.zip",
+      "payloadUrl": "https://rayrod-tv.github.io/MVRH/LuigisMansion-VR-13.zip",
       "payloadSha256": "1d49c28e365d98913dd34a4c62e90396d7691272f2cad818923b6c068bd9c577",
       "payloadBytes": 1007887,
       "status": "experimental"
