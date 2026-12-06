@@ -100,7 +100,9 @@
         "Patch 2 - First release through the hub: four view modes, controller rumble, comfort options."
       ],
       "questActivity": "tv.rayrod.ringracers/.RingRacersActivity",
-      "questStatus": "coming soon",
+      "questApkUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/dkr-quest/RingRacers-VR-Quest.apk",
+      "questApkSha256": "dee750000c856759a0cc7a4275f110da1b76848b419c525fdbb54de270b5fe6d",
+      "questApkBytes": 9857731,
       "questData": [
         "bios.pk3",
         "models.dat",
