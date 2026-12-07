@@ -238,10 +238,10 @@
     "bytes": 8044989
   },
   "hub": {
-    "version": "1.0.41",
-    "url": "https://github.com/RaYRoD-TV/MVRH/releases/download/hub-1.0.41/MultiverseVRHub.exe",
-    "sha256": "60cd52fbc56f3b182f0b8e01674286a5cd769a2f4bcfdfe2a780bb9222b9b951",
-    "bytes": 22218240,
+    "version": "1.0.42",
+    "url": "https://github.com/RaYRoD-TV/MVRH/releases/download/hub-1.0.42/MultiverseVRHub.exe",
+    "sha256": "380303d703d20e497ed92540fd09c8505ad62c0ae81b367254d00e8f2c9d7604",
+    "bytes": 22275584,
     "page": "https://github.com/RaYRoD-TV/MVRH/releases/latest"
   },
   "held": [
@@ -1309,7 +1309,7 @@
       "port": "MVRH Retro 3D",
       "nintendo": true,
       "group": "NES",
-      "version": "8",
+      "version": "9",
       "installDir": "mvrh/games/SuperMarioBros3",
       "patchDir": "launcher/SuperMarioBros3",
       "officialHome": "https://rayrodtv.com/",
@@ -1317,8 +1317,13 @@
       "officialZip": "SuperMarioBros3-base-2.zip",
       "exeName": "SMB3Recomp.exe",
       "patchFile": "smb3vr.patch",
-      "whatsNew": "Fixes the First-Person black hole under Mario's feet (hidden while standing, soft translucent airborne drop-shadow when jumping), raises First-Person eye height with an automatic floor-clearance guard, adds reliable one-step VR menu access for PSVR2, SteamVR, Index, Quest, Pico, and WMR controllers (Menu, L3+R3, hold L3, or hold Y on World Map), fixes SteamVR dual-quad blending, and hides the mini 2D side screen on the Title screen and when menus or toasts are open.",
+      "whatsNew": "Right Trigger performs the Spin Jump Attack, Left Grip short-tap snaps Mario back onto the 2D game track and toggles Free Roam (hold Left Grip to duck or enter pipes), Start on the Title screen starts the game instead of opening the VR menu, custom 3D Mario animations are smoothly articulated across all 7 suits, floating/under-map World 1-1 geometry and artificial close-in hedge walls are gone for full open-horizon exploration with zero fall-through, First-Person VR adds a sealed lower body with zero black-hole clipping, World 1-4 autoscroll push and World 1-5 upward pipes/Toad House chests are fixed, air-stage platforms are wider and solid, 2D Pixel mode switches every enemy including Koopalings, and exploration timer is unlimited by default.",
       "changelog": [
+        "Version 9 - Right Trigger (Primary Trigger) performs the Spin Jump Attack in levels; Left Grip short-tap returns Mario cleanly to the main 2D track and toggles Free Roam (hold Left Grip to duck or enter pipes); Start/Menu on the Title screen launches the game instead of opening the VR menu.",
+        "Version 9 - Articulated custom 3D Mario animations across all 7 suits with smooth thigh/knee and forearm/elbow bending, bouncy walk/run cycles, P-speed airplane arms, tucked crouch, and raised-fist jump.",
+        "Version 9 - Removed floating/under-map geometry and the close-in green hedge wall on World 1-1, grounded occluded bolted blocks and back shelves, and backed full open-horizon exploration with continuous terrain collision and zero fall-through.",
+        "Version 9 - Sealed First-Person Mario lower body and collar cap with true camera-facing alignment, raised suit-aware eye height and posture auto-recenter, and soft airborne landing shadow over terrain.",
+        "Version 9 - Fixed World 1-4 autoscroll sideways drift and widened moving platforms/air-stage blocks, fixed World 1-5 upward ceiling pipes and Toad House chests (open with A, B, or X from anywhere in the room), switched all enemies including Koopalings in 2D Pixel style, enabled Meta Touch Plus/Pico/PSVR2-friendly OpenXR profiles, hardened progress auto-save safety, and made the level timer unlimited by default (toggleable in Cheats).",
         "Version 8 - Removes the solid black hole and white ring beneath Mario's feet: the ground indicator stays hidden while standing and draws a soft feathered translucent drop-shadow only while airborne (plus a soft stomp-alignment halo over enemies or high jumps).",
         "Version 8 - Raises First-Person eye height (15.5 px Small Mario, 25.5 px Big Mario) with an automatic floor-clearance guard and posture height recenter on entering First Person so you never sit at floor level.",
         "Version 8 - Fixes VR menu access on PSVR2, SteamVR, Index, Quest, Pico, and WMR controllers: open or close the VR menu in one step with Menu, L3 + R3 together, hold L3 (0.40 s), or hold Y on the World Map (or press RT/A while paused) without toggling rows on open.",
@@ -1358,13 +1363,13 @@
         "Version 1 - Natural AAA handshake-cant suit-matched 3D VR hands with finger curl, two-hand motion verbs (tail swing, fireball/shell flick, block punch), one-click VR comfort presets, directional hand haptics, and spatial audio.",
         "Version 1 - Hold both grips for half a second to recenter; opens flat on your monitor when no headset is running."
       ],
-      "launchNote": "First run asks once for your own Super Mario Bros. 3 (USA) (PRG 0) NES ROM (.nes, 384 KB) and remembers it. Auto-saves progress on the World Map and on exit (F5/F9 or Pause Menu). VR: Menu, L3+R3, or hold L3 (0.40 s) opens the VR Menu; L3 tap toggles Free Roam (with toast); Right Stick Click cycles 3D views (hold 0.40 s for 2D Theater); tap Right Grip toggles 2D Pixel vs 3D for everyone; Y does Spin Jump Attack (hold Y on World Map for VR Menu); hold Left Grip to Duck / Enter Pipes; hold Left Trigger to rewind; Right Grip + Trigger enters Create Mode; hold both grips to recenter. Gamepad: L3 toggles Free Roam, LB/L1 toggles 2D/3D, RB/R1 toggles 2D Pixel vs 3D, Y Spin Jumps, RT/R2 Ducks / Enters Pipes, Touchpad toggles Open World.",
-      "payloadUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/smb3-patch/SuperMarioBros3-VR-8.zip",
-      "payloadSha256": "2d58ab52a8cfbd5d1f6a53e2cfe47d1211bdd978ab675864733f82b8c4496713",
-      "payloadBytes": 124281219,
+      "launchNote": "First run asks once for your own Super Mario Bros. 3 (USA) (PRG 0) NES ROM (.nes, 384 KB) and remembers it. Auto-saves safely on the World Map and on exit (F5/F9 or Pause Menu); level timer is unlimited by default for 3D exploration (toggle in Cheats -> Timer or press T). VR: Start/Menu starts the game on the Title screen and opens the VR Menu in play (or use L3+R3, hold L3 0.40 s, or hold Y on World Map); Right Trigger performs Spin Jump Attack; tap Left Grip returns Mario to the 2D track and toggles Free Roam (hold Left Grip to duck or enter pipes); L3 tap also toggles Free Roam; Right Stick Click cycles 3D views (hold 0.40 s for 2D Theater); tap Right Grip switches 2D Pixel vs 3D for Mario and all enemies; hold Left Trigger to rewind; Right Grip + Trigger enters Create Mode; hold both grips to recenter. Gamepad: L3 toggles Free Roam, LB/L1 toggles 2D/3D, RB/R1 toggles 2D Pixel vs 3D, Y Spin Jumps, RT/R2 Ducks / Enters Pipes, Touchpad toggles Open World.",
+      "payloadUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/smb3-patch/SuperMarioBros3-VR-9.zip",
+      "payloadSha256": "5d6fa31829687d989f49abe4a5716d258ba66ec4d8e6e42eaca9af428ca220e2",
+      "payloadBytes": 124303309,
       "status": "experimental",
-      "patch": "https://github.com/RaYRoD-TV/MVRH/releases/download/smb3-patch/SuperMarioBros3-VR-8.zip",
-      "patchSha256": "2d58ab52a8cfbd5d1f6a53e2cfe47d1211bdd978ab675864733f82b8c4496713"
+      "patch": "https://github.com/RaYRoD-TV/MVRH/releases/download/smb3-patch/SuperMarioBros3-VR-9.zip",
+      "patchSha256": "5d6fa31829687d989f49abe4a5716d258ba66ec4d8e6e42eaca9af428ca220e2"
     }
   ]
 }
