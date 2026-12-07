@@ -238,10 +238,10 @@
     "bytes": 8044989
   },
   "hub": {
-    "version": "1.0.40",
-    "url": "https://github.com/RaYRoD-TV/MVRH/releases/download/hub-1.0.40/MultiverseVRHub.exe",
-    "sha256": "c11ca7aef608bec081e8fc8bb8872d074f89db105b2c15f0129340dd7e1036b9",
-    "bytes": 22186496,
+    "version": "1.0.41",
+    "url": "https://github.com/RaYRoD-TV/MVRH/releases/download/hub-1.0.41/MultiverseVRHub.exe",
+    "sha256": "60cd52fbc56f3b182f0b8e01674286a5cd769a2f4bcfdfe2a780bb9222b9b951",
+    "bytes": 22218240,
     "page": "https://github.com/RaYRoD-TV/MVRH/releases/latest"
   },
   "held": [
@@ -1307,7 +1307,7 @@
       "port": "MVRH Retro 3D",
       "nintendo": true,
       "group": "NES",
-      "version": "7",
+      "version": "8",
       "installDir": "mvrh/games/SuperMarioBros3",
       "patchDir": "launcher/SuperMarioBros3",
       "officialHome": "https://rayrodtv.com/",
@@ -1315,8 +1315,13 @@
       "officialZip": "SuperMarioBros3-base-2.zip",
       "exeName": "SMB3Recomp.exe",
       "patchFile": "smb3vr.patch",
-      "whatsNew": "L3 now toggles Free Roam with a crisp VR and flat toast, 2D side screen is on by default, effortless 2D/3D view toggle (V, LB/L1, hold Right Stick) with toasts, centered balanced pause menu by default, smoother Free Roam steering with no floor clipping or area blocking, and reliable 3D model loading and recovery.",
+      "whatsNew": "Fixes the First-Person black hole under Mario's feet (hidden while standing, soft translucent airborne drop-shadow when jumping), raises First-Person eye height with an automatic floor-clearance guard, adds reliable one-step VR menu access for PSVR2, SteamVR, Index, Quest, Pico, and WMR controllers (Menu, L3+R3, hold L3, or hold Y on World Map), fixes SteamVR dual-quad blending, and hides the mini 2D side screen on the Title screen and when menus or toasts are open.",
       "changelog": [
+        "Version 8 - Removes the solid black hole and white ring beneath Mario's feet: the ground indicator stays hidden while standing and draws a soft feathered translucent drop-shadow only while airborne (plus a soft stomp-alignment halo over enemies or high jumps).",
+        "Version 8 - Raises First-Person eye height (15.5 px Small Mario, 25.5 px Big Mario) with an automatic floor-clearance guard and posture height recenter on entering First Person so you never sit at floor level.",
+        "Version 8 - Fixes VR menu access on PSVR2, SteamVR, Index, Quest, Pico, and WMR controllers: open or close the VR menu in one step with Menu, L3 + R3 together, hold L3 (0.40 s), or hold Y on the World Map (or press RT/A while paused) without toggling rows on open.",
+        "Version 8 - Fixes SteamVR dual-quad layer conflicts and premultiplied alpha blending on VR menus and toasts, adds automatic layer fallback, and logs active OpenXR controller profiles to vr-log.txt.",
+        "Version 8 - Hides the floating mini 2D NES side screen on the Title screen and whenever the Pause banner, VR Menu, or a HUD toast is open, while keeping it ON by default throughout gameplay and the World Map.",
         "Version 7 - Maps L3 (Gamepad Left Stick Click and VR Left Stick tap) to toggle 3D Free Roam vs 2D Classic Lane, with a crisp HUD toast in both VR and flat play.",
         "Version 7 - Turns the floating 2D NES side screen ON by default in VR (and keeps it steady on its own layer when toasts appear) without losing it when toggling 2D/3D.",
         "Version 7 - Improves 2D <-> 3D view switching everywhere (V, Gamepad LB/L1, hold VR Right Stick 0.40s, or Pause Menu VR VIEW) with instant toasts in both 3D and Theater.",
@@ -1351,13 +1356,13 @@
         "Version 1 - Natural AAA handshake-cant suit-matched 3D VR hands with finger curl, two-hand motion verbs (tail swing, fireball/shell flick, block punch), one-click VR comfort presets, directional hand haptics, and spatial audio.",
         "Version 1 - Hold both grips for half a second to recenter; opens flat on your monitor when no headset is running."
       ],
-      "launchNote": "First run asks once for your own Super Mario Bros. 3 (USA) (PRG 0) NES ROM (.nes, 384 KB) and remembers it. Auto-saves progress on the World Map and on exit (F5/F9 or Pause Menu). VR: L3 tap toggles Free Roam (with toast), Right Stick Click cycles 3D views (hold 0.40 s for 2D Theater), tap Right Grip toggles 2D Pixel vs 3D for everyone, Y does Spin Jump Attack, hold Left Grip to Duck / Enter Pipes, hold Left Trigger to rewind, Right Grip + Trigger enters Create Mode, hold both grips to recenter. Gamepad: L3 toggles Free Roam, LB/L1 toggles 2D/3D, RB/R1 toggles 2D Pixel vs 3D, Y Spin Jumps, RT/R2 Ducks / Enters Pipes, Touchpad toggles Open World.",
-      "payloadUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/smb3-patch/SuperMarioBros3-VR-7.zip",
-      "payloadSha256": "d6f130dad15e99d3ad5d0dc4ce88fc30e0b27a5c134c1556854cc4e32322a381",
-      "payloadBytes": 123701399,
+      "launchNote": "First run asks once for your own Super Mario Bros. 3 (USA) (PRG 0) NES ROM (.nes, 384 KB) and remembers it. Auto-saves progress on the World Map and on exit (F5/F9 or Pause Menu). VR: Menu, L3+R3, or hold L3 (0.40 s) opens the VR Menu; L3 tap toggles Free Roam (with toast); Right Stick Click cycles 3D views (hold 0.40 s for 2D Theater); tap Right Grip toggles 2D Pixel vs 3D for everyone; Y does Spin Jump Attack (hold Y on World Map for VR Menu); hold Left Grip to Duck / Enter Pipes; hold Left Trigger to rewind; Right Grip + Trigger enters Create Mode; hold both grips to recenter. Gamepad: L3 toggles Free Roam, LB/L1 toggles 2D/3D, RB/R1 toggles 2D Pixel vs 3D, Y Spin Jumps, RT/R2 Ducks / Enters Pipes, Touchpad toggles Open World.",
+      "payloadUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/smb3-patch/SuperMarioBros3-VR-8.zip",
+      "payloadSha256": "2d58ab52a8cfbd5d1f6a53e2cfe47d1211bdd978ab675864733f82b8c4496713",
+      "payloadBytes": 124281219,
       "status": "experimental",
-      "patch": "https://github.com/RaYRoD-TV/MVRH/releases/download/smb3-patch/SuperMarioBros3-VR-7.zip",
-      "patchSha256": "d6f130dad15e99d3ad5d0dc4ce88fc30e0b27a5c134c1556854cc4e32322a381"
+      "patch": "https://github.com/RaYRoD-TV/MVRH/releases/download/smb3-patch/SuperMarioBros3-VR-8.zip",
+      "patchSha256": "2d58ab52a8cfbd5d1f6a53e2cfe47d1211bdd978ab675864733f82b8c4496713"
     }
   ]
 }
