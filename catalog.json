@@ -1309,7 +1309,7 @@
       "port": "MVRH Retro 3D",
       "nintendo": true,
       "group": "NES",
-      "version": "10",
+      "version": "11",
       "installDir": "mvrh/games/SuperMarioBros3",
       "patchDir": "launcher/SuperMarioBros3",
       "officialHome": "https://rayrodtv.com/",
@@ -1317,8 +1317,12 @@
       "officialZip": "SuperMarioBros3-base-2.zip",
       "exeName": "SMB3Recomp.exe",
       "patchFile": "smb3vr.patch",
-      "whatsNew": "Infinite draw distance across every stage and open world (120,000 px desktop and VR clip range with 32-bit float depth and pushed-out horizon haze) so enemies, lifts, blocks, and distant scenery stay crisp from afar with zero pop-in or pop-out. Removed the 40 px enemy pop-out dead-zone, added 512-spawn coverage including all moving lifts, Thwomps, tilting rows, Giant ? blocks, clouds, and rare enemies, added seamless off-screen NES RAM handoff, and restored flat 2D silhouettes in 2D Pixel Art mode. Fixed silent prop drops by expanding surroundings render slots from 4 to 8 (restoring open-country bush groves, ice crystals, and fortress lava banks), expanded Create Mode piece groups to 64 with instant initial load, padded animated bounds so swaying props never pop out at screen edges, removed the 64-roamer open-world cap, and upgraded sun shadows to 4096x4096 (1,200 px reach) with VR viewer-centered shadows and zero AO cutoff seam.",
+      "whatsNew": "Eliminated aliasing and broken ink lines across both desktop and VR: added 4x hardware MSAA with closest-sample normal/depth resolve plus FXAA 3.11 edge-span anti-aliasing (even at 1x VR eye resolution), upgraded tile and 3D model textures to 16x anisotropic hardware mipmaps with analytic sharp-pixel anti-aliasing up close, switched ink outlines to smooth vertex normals with 8-neighbor Sobel plane-consistent smoothstep edges, fixed no-ink valley ground erasing hill and terrace outlines, fixed sky-side silhouette fade, removed broken dotted crease dashes on rounded terrace lips, and band-limited Light CRT scanlines to remove sky/surface moire.",
       "changelog": [
+        "Version 11 - True 4x hardware MSAA (closest-sample depth/normal resolve) plus FXAA 3.11 edge-span anti-aliasing across both desktop and VR, eliminating polygon and outline stair-stepping even at 1x VR eye resolution.",
+        "Version 11 - Unbroken, anti-aliased ink outlines everywhere: switched to smooth vertex normals and 8-neighbor Sobel plane-consistent smoothstep edges, fixed no-ink valley floor erasing hill and terrace outlines, fixed sky-side silhouette fade, and eliminated broken dotted crease dashes on rounded terrace lips.",
+        "Version 11 - 16x anisotropic hardware-mipmapped tile and 3D model textures with analytic sharp-pixel anti-aliasing up close, removing brick/dirt/hill moire and saw-tooth diagonal texel edges while keeping NES pixel art crisp.",
+        "Version 11 - Band-limited Light Retro CRT scanlines and grille to remove sky/surface moire on monitors and VR headsets, anti-aliased far horizon grass lines, energy-conserved distant fortress mortar joints, smooth shadow speculars, and seamless Starry Night stars.",
         "Version 10 - Infinite draw distance across every stage and open world: raised desktop and VR clip distance to 120,000 px with 32-bit float depth precision and pushed atmospheric haze far to the horizon so distant landscapes, props, and enemies stay crisp.",
         "Version 10 - Pop-free enemies, moving lifts, and items across the entire level: removed the 40 px pop-out dead-zone, added 512-spawn coverage (all moving lifts, Thwomps, tilting rows, Giant ? blocks, clouds, and rare enemies), added seamless off-screen NES RAM handoff, and restored flat 2D silhouettes in 2D Pixel Art mode.",
         "Version 10 - Fixed silent prop and scenery drops: expanded surroundings slots from 4 to 8 (restoring open-country groves, ice crystals, and fortress lava banks), raised Create Mode groups to 64 with synchronous initial build, padded animated bounds against edge pop-out, and lifted the 64-roamer open-world cap.",
@@ -1368,12 +1372,12 @@
         "Version 1 - Hold both grips for half a second to recenter; opens flat on your monitor when no headset is running."
       ],
       "launchNote": "First run asks once for your own Super Mario Bros. 3 (USA) (PRG 0) NES ROM (.nes, 384 KB) and remembers it. Auto-saves safely on the World Map and on exit (F5/F9 or Pause Menu); level timer is unlimited by default for 3D exploration (toggle in Cheats -> Timer or press T). VR: Start/Menu starts the game on the Title screen and opens the VR Menu in play (or use L3+R3, hold L3 0.40 s, or hold Y on World Map); Right Trigger performs Spin Jump Attack; tap Left Grip returns Mario to the 2D track and toggles Free Roam (hold Left Grip to duck or enter pipes); L3 tap also toggles Free Roam; Right Stick Click cycles 3D views (hold 0.40 s for 2D Theater); tap Right Grip switches 2D Pixel vs 3D for Mario and all enemies; hold Left Trigger to rewind; Right Grip + Trigger enters Create Mode; hold both grips to recenter. Gamepad: L3 toggles Free Roam, LB/L1 toggles 2D/3D, RB/R1 toggles 2D Pixel vs 3D, Y Spin Jumps, RT/R2 Ducks / Enters Pipes, Touchpad toggles Open World.",
-      "payloadUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/smb3-patch/SuperMarioBros3-VR-10.zip",
-      "payloadSha256": "05aaa69342b4da2b19670c606256a0df8318c42ef640f3371353c12f278f114e",
-      "payloadBytes": 124309880,
+      "payloadUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/smb3-patch/SuperMarioBros3-VR-11.zip",
+      "payloadSha256": "db5034ae475193bcbd2136bdc4d40b0739c75e0576f7003c7d483d4cc461b91e",
+      "payloadBytes": 124317642,
       "status": "experimental",
-      "patch": "https://github.com/RaYRoD-TV/MVRH/releases/download/smb3-patch/SuperMarioBros3-VR-10.zip",
-      "patchSha256": "05aaa69342b4da2b19670c606256a0df8318c42ef640f3371353c12f278f114e"
+      "patch": "https://github.com/RaYRoD-TV/MVRH/releases/download/smb3-patch/SuperMarioBros3-VR-11.zip",
+      "patchSha256": "db5034ae475193bcbd2136bdc4d40b0739c75e0576f7003c7d483d4cc461b91e"
     }
   ]
 }
