@@ -101,8 +101,8 @@
       ],
       "questActivity": "tv.rayrod.ringracers/.RingRacersActivity",
       "questApkUrl": "https://github.com/RaYRoD-TV/MVRH/releases/download/dkr-quest/RingRacers-VR-Quest.apk",
-      "questApkSha256": "dee750000c856759a0cc7a4275f110da1b76848b419c525fdbb54de270b5fe6d",
-      "questApkBytes": 9857731,
+      "questApkSha256": "f6bbc0631819f59b6529d295defb0e8e3acd34c9abf87652a2b0b85e37c998f1",
+      "questApkBytes": 9862975,
       "questData": [
         "bios.pk3",
         "models.dat",
